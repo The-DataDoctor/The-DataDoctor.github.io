@@ -19,13 +19,19 @@ My focus is performance tuning and automation, which means not doing recurring D
 
 ## My history with IDUG
 
-IDUG, the International Db2 Users Group, is independent of IBM and one of the most important places for everyone who works with Db2. My first IDUG conference was in Prague in 2011, as an attendee. After a few more visits I applied as a volunteer in 2016 and was accepted into the Conference Planning Committee (CPC), starting with the 2017 conference in Lisbon.
+IDUG, the International Db2 Users Group, is the largest independent user group for Db2 LUW and Db2 z/OS. It is one of the most important places for everyone who works with Db2. My first IDUG conference was in Prague in 2011, as an attendee. After a few more visits I applied as a volunteer in 2016 and was accepted into the Conference Planning Committee (CPC), starting with the 2017 conference in Lisbon.
 
 I applied because I wanted to give something back to the community. I did not think I would ever speak myself. I did not see myself as an expert with enough knowledge for that. I still gave my first talk in 2018 in Malta.
 
 In 2021, in the middle of the pandemic, I was chair of a virtual IDUG conference. In 2022 I was chair of the first in-person conference in EMEA after the pandemic. In 2024 I joined the IDUG Board of Directors. That meant I was officially no longer part of the EMEA CPC, but I was appointed Board Liaison for the CPC right away. So I have stayed with the committee to this day.
 
-All of this is volunteer work. And it is the reason why I recommend the **free IDUG membership** to everyone: the articles and presentations there are a treasure trove.
+All of IDUG is volunteer work, by users for users. And that is the reason why I recommend the **[free IDUG membership](https://www.idug.org/create-account)** to everyone: the articles and presentations there are a treasure trove.
+
+## Connections to IBM
+
+Yes, this blog is independent of IBM. Still, I want to briefly mention my connections here, so that no wrong impression arises.
+
+For one, I have been an IBM Champion almost continuously since 2018. For another, I am part of the IBM Db2 Technical Advisory Board (TAB). That is a group of users and consultants selected by IBM who are in direct contact, under NDA, with the people responsible for Db2 and with its developers. We are shown roadmaps and, to some extent, help shape the future of the product.
 
 ## Why my own blog?
 
@@ -41,11 +47,7 @@ The German post is always the starting point. The English version is a separate,
 
 ## What to expect
 
-The name is no coincidence: I'm a Doctor Who fan, and the clinic and the doctor were an obvious fit. The posts are sorted into three categories:
-
-- **Diagnoses:** troubleshooting, how to find out what is wrong with a Db2 system.
-- **Prescriptions:** practical how-tos that actually work.
-- **Regenerations:** upgrades, migrations and renewing a system.
+The name is no coincidence: I'm a Doctor Who fan, and the clinic and the doctor were an obvious fit.
 
 The topics come from my daily work: performance tuning, automation and AI in the DBA's daily work. I only write about what I have tested myself, and I say honestly where there are limits and pitfalls.
 
