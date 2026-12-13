@@ -26,7 +26,7 @@ The legal basis is my legitimate interest in a secure and reliable presentation 
 
 ## External links
 
-Links to LinkedIn, GitHub, IDUG and other sites lead to services with their own privacy policies. They only process data once you follow the link.
+Links to LinkedIn, GitHub, [IDUG](https://www.idug.org/) and other sites lead to services with their own privacy policies. They only process data once you follow the link.
 
 ## Contact
 

@@ -24,4 +24,4 @@ FETCH FIRST 10 ROWS ONLY;
 
 This lists the ten largest tables by row count (based on current statistics). Just an example for this welcome message.
 
-*This is an unofficial, personal blog and is not affiliated with IBM.*
+*This is an unofficial, personal blog and is not directly affiliated with IBM or [IDUG](https://www.idug.org/).*

@@ -23,4 +23,4 @@ Ehrenamtlich engagiere ich mich bei der [IDUG](https://www.idug.org/), der Inter
 
 Du findest mich auf [LinkedIn](https://www.linkedin.com/in/sebastian-zok-6a88b058/) und [GitHub](https://github.com/The-DataDoctor). Weitere Wege stehen auf der [Kontaktseite]({{< relref "kontakt" >}}).
 
-Dies ist ein privates Blog. Die Meinungen sind meine und stehen in keiner Verbindung zu IBM oder meinem Arbeitgeber. Siehe den [Haftungsausschluss]({{< relref "haftungsausschluss" >}}).
+Dies ist ein privates Blog. Die Meinungen sind meine und stehen in keiner direkten Verbindung zu IBM, der [IDUG](https://www.idug.org/) oder meinem Arbeitgeber. Siehe den [Haftungsausschluss]({{< relref "haftungsausschluss" >}}).

@@ -23,4 +23,4 @@ I volunteer for [IDUG](https://www.idug.org/), the International Db2 Users Group
 
 You find me on [LinkedIn](https://www.linkedin.com/in/sebastian-zok-6a88b058/) and [GitHub](https://github.com/The-DataDoctor). More ways are on the [contact page]({{< relref "contact" >}}).
 
-This is a personal blog. The opinions are mine and are not affiliated with IBM or my employer. See the [disclaimer]({{< relref "disclaimer" >}}).
+This is a personal blog. The opinions are mine and are not directly affiliated with IBM, [IDUG](https://www.idug.org/) or my employer. See the [disclaimer]({{< relref "disclaimer" >}}).

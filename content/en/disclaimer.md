@@ -7,7 +7,7 @@ translationKey: "disclaimer"
 
 ## Unofficial and personal
 
-This is a personal blog. The opinions and examples are mine. They are not statements of IBM, of my employer or of any other organisation, and this blog is not affiliated with any of them. I volunteer for IDUG, but I do not write on behalf of IDUG.
+This is a personal blog. The opinions and examples are mine. They are not statements of IBM, of my employer or of any other organisation, and this blog is not directly affiliated with any of them. I volunteer for [IDUG](https://www.idug.org/), but I do not write on behalf of [IDUG](https://www.idug.org/).
 
 IBM, Db2 and other product names are trademarks of their respective owners. They are used here to describe the products.
 
