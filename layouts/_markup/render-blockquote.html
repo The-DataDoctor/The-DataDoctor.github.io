@@ -1,0 +1,8 @@
+{{- if eq .Type "alert" -}}
+<div class="callout callout-{{ .AlertType }}">
+  <div class="callout-title">{{ with .AlertTitle }}{{ . }}{{ else }}{{ .AlertType | title }}{{ end }}</div>
+  <div class="callout-body">{{ .Text }}</div>
+</div>
+{{- else -}}
+<blockquote>{{ .Text }}</blockquote>
+{{- end -}}

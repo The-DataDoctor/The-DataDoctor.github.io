@@ -1,0 +1,16 @@
+/* Obsidian style callouts: > [!note] Title */
+.callout {
+  margin: 1.2rem 0;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid var(--secondary);
+  border-radius: 6px;
+  background: var(--code-bg);
+}
+.callout-title { font-weight: 700; margin-bottom: 0.4rem; }
+.callout-body > :first-child { margin-top: 0; }
+.callout-body > :last-child { margin-bottom: 0; }
+.callout-note { border-left-color: #3b82f6; }
+.callout-tip { border-left-color: #10b981; }
+.callout-warning { border-left-color: #f59e0b; }
+.callout-danger, .callout-caution { border-left-color: #ef4444; }
+.callout-prereq { border-left-color: #8b5cf6; }
