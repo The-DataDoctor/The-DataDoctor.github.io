@@ -24,4 +24,4 @@ FETCH FIRST 10 ROWS ONLY;
 
 Das listet die zehn größten Tabellen nach Zeilenzahl auf (basierend auf den aktuellen Statistiken). Nur ein kleines Beispiel für diese Willkommensnachricht.
 
-*Dies ist ein inoffizielles, privates Blog und steht in keiner Verbindung zu IBM.*
+*Dies ist ein inoffizielles, privates Blog und steht in keiner direkten Verbindung zu IBM.*
