@@ -7,7 +7,7 @@ translationKey: "disclaimer"
 
 ## Inoffiziell und privat
 
-Dies ist ein privates Blog. Die Meinungen und Beispiele sind meine. Sie sind keine Aussagen von IBM, meinem Arbeitgeber oder einer anderen Organisation, und dieses Blog steht in keiner Verbindung zu ihnen. Ich engagiere mich ehrenamtlich bei der IDUG, schreibe hier aber nicht im Namen der IDUG.
+Dies ist ein privates Blog. Die Meinungen und Beispiele sind meine. Sie sind keine Aussagen von IBM, meinem Arbeitgeber oder einer anderen Organisation, und dieses Blog steht in keiner direkten Verbindung zu ihnen. Ich engagiere mich ehrenamtlich bei der IDUG, schreibe hier aber nicht im Namen der IDUG.
 
 IBM, Db2 und weitere Produktnamen sind Marken ihrer jeweiligen Inhaber. Sie werden hier genannt, um die Produkte zu beschreiben.
 
