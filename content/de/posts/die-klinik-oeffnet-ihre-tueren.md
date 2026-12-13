@@ -51,4 +51,4 @@ Der Name ist kein Zufall: Ich bin Doctor Who Fan, und die Klinik und der Doktor 
 
 Die Themen kommen aus meinem Alltag: Performance Tuning, Automation und KI im DBA Alltag. Ich schreibe nur über das, was ich selbst getestet habe, und sage ehrlich dazu, wo es Einschränkungen und Stolpersteine gibt.
 
-Dies ist ein privates Blog. Die Meinungen sind meine und stehen in keiner Verbindung zu IBM, zur IDUG oder zu meinem Arbeitgeber. Siehe den [Haftungsausschluss](/de/haftungsausschluss/).
+Dies ist ein privates Blog. Die Meinungen sind meine und stehen in keiner direkten Verbindung zu IBM, zur IDUG oder zu meinem Arbeitgeber. Siehe den [Haftungsausschluss](/de/haftungsausschluss/).

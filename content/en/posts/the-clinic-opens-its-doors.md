@@ -51,4 +51,4 @@ The name is no coincidence: I'm a Doctor Who fan, and the clinic and the doctor 
 
 The topics come from my daily work: performance tuning, automation and AI in the DBA's daily work. I only write about what I have tested myself, and I say honestly where there are limits and pitfalls.
 
-This is a personal blog. The opinions are mine and are not affiliated with IBM, IDUG or my employer. See the [disclaimer](/en/disclaimer/).
+This is a personal blog. The opinions are mine and are not directly affiliated with IBM, IDUG or my employer. See the [disclaimer](/en/disclaimer/).
