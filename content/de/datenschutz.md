@@ -26,7 +26,7 @@ Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren und zuverläss
 
 ## Externe Links
 
-Links zu LinkedIn, GitHub, IDUG und anderen Seiten führen zu Diensten mit eigenen Datenschutzerklärungen. Sie verarbeiten Daten erst, wenn du dem Link folgst.
+Links zu LinkedIn, GitHub, [IDUG](https://www.idug.org/) und anderen Seiten führen zu Diensten mit eigenen Datenschutzerklärungen. Sie verarbeiten Daten erst, wenn du dem Link folgst.
 
 ## Kontakt
 
