@@ -10,7 +10,7 @@ summary: "db2advis tells you how much all recommended indexes help together. A s
 ---
 You ran `db2advis`, it recommends five indexes, and it promises that your workload gets 80 percent cheaper. Do you create all five?
 
-Creating indexes in a production database is surgery on the open heart: it costs space, it slows down writes, and building an index on a large table takes time. This post is about a small shell script that lets you rehearse the operation first. It rates every recommended index on its own, in combination if you want, and shows what happens to I/O and to CPU. German version: [Deutsche Fassung]({{post:de}}).
+Creating indexes in a production database is surgery on the open heart: it costs space, it slows down writes, and building an index on a large table takes time. This post is about a small shell script that lets you rehearse the operation first. It rates every recommended index on its own, in combination if you want, and shows what happens to I/O and to CPU. German version: [Deutsche Fassung](/de/posts/vor-der-operation-am-offenen-herzen-index-empfehlungen-virtuell-testen/).
 
 ## The idea and the problem
 

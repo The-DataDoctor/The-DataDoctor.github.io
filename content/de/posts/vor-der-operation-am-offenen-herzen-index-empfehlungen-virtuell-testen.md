@@ -10,7 +10,7 @@ summary: "db2advis sagt dir nur, wie viel alle empfohlenen Indexe zusammen bring
 ---
 `db2advis` empfiehlt dir fünf Indexe und verspricht, dass dein Workload 80 Prozent billiger wird. Legst du alle fünf an?
 
-Indexe in einer Produktionsdatenbank anzulegen ist eine Operation am offenen Herzen: Es kostet Platz, bremst Schreibzugriffe, und der Aufbau auf einer großen Tabelle dauert. In diesem Post geht es um ein kleines Shell Skript, mit dem du die Operation vorher proben kannst. Es bewertet jeden empfohlenen Index einzeln, bei Bedarf auch in Kombination, und zeigt, was mit I/O und CPU passiert. English version: [English version]({{post:en}}).
+Indexe in einer Produktionsdatenbank anzulegen ist eine Operation am offenen Herzen: Es kostet Platz, bremst Schreibzugriffe, und der Aufbau auf einer großen Tabelle dauert. In diesem Post geht es um ein kleines Shell Skript, mit dem du die Operation vorher proben kannst. Es bewertet jeden empfohlenen Index einzeln, bei Bedarf auch in Kombination, und zeigt, was mit I/O und CPU passiert. English version: [English version](/en/posts/before-production-surgery-dry-running-index-recommendations/).
 
 ## Idee und Problemstellung
 
